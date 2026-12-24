@@ -1,0 +1,3 @@
+# No third-party dependencies: standard library only (tkinter, pathlib, argparse).
+# This file exists so build scripts can run `pip install -r requirements.txt`
+# uniformly; PyInstaller is a build-time tool installed separately.
